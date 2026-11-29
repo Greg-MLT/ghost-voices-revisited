@@ -1,0 +1,11 @@
+condition,title,tradition,predicted_class,African,European,Native American
+full,Why Spiders Are Always Found in the Corners of Ceilings,West African,European,0.23123103380203247,0.5128805637359619,0.2558883726596832
+full,The Rabbit and the Tar Wolf - Version 1,Cherokee,Native American,0.12731225788593292,0.19086837768554688,0.6818193793296814
+full,The Rabbit and the Tar Wolf - Version 2,Cherokee,European,0.3022119700908661,0.41688916087150574,0.2808988392353058
+full,The Rabbit and the Frenchman,Biloxi,European,0.1919286996126175,0.4144347310066223,0.3936365246772766
+full,Bouqui and Lapin: The Well,French Louisiana,European,0.16171647608280182,0.5799974203109741,0.25828611850738525
+truncated,Why Spiders Are Always Found in the Corners of Ceilings,West African,European,0.314958393573761,0.47633054852485657,0.20871105790138245
+truncated,The Rabbit and the Tar Wolf - Version 1,Cherokee,Native American,0.16429536044597626,0.16848286986351013,0.66722172498703
+truncated,The Rabbit and the Tar Wolf - Version 2,Cherokee,European,0.2756575047969818,0.41519325971603394,0.30914920568466187
+truncated,The Rabbit and the Frenchman,Biloxi,European,0.1921842247247696,0.5048529505729675,0.3029628098011017
+truncated,Bouqui and Lapin: The Well,French Louisiana,Native American,0.15544180572032928,0.37407422065734863,0.47048404812812805
