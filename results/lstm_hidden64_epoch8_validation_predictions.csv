@@ -1,0 +1,37 @@
+condition,id,title,word_count,actual,predicted,correct
+full,Cherokee_10,ORIGIN OF THE PLEIADES AND THE PINE,366,Native American,Native American,True
+full,French_32,THE SIREN OF LA FRESNAYE,1690,European,European,True
+full,French_17,THE KING AND HIS THREE SONS,454,European,European,True
+full,Cherokee_25,FLINT VISITS THE RABBIT,497,Native American,Native American,True
+full,African_IX,WHY WE SEE ANTS CARRYING BUNDLES AS BIG AS THEMSELVES,869,African,African,True
+full,French_11,THE BAKER’S THREE DAUGHTERS,3772,European,African,False
+full,African_XXI,THE HUNTER AND THE TORTOISE,567,African,African,True
+full,French_18,FANCH SCOUARNEC,3810,European,Native American,False
+full,African_IV,THUNDER AND ANANSI,1083,African,African,True
+full,African_XXV,MAKU MAWU AND MAKU FIA,1157,African,European,False
+full,African_XXXIV,THE OMANHENE WHO LIKED RIDDLES,900,African,Native American,False
+full,Cherokee_6,HOW THEY BROUGHT BACK THE TOBACCO,724,Native American,Native American,True
+full,French_29,THE FAIRIES’ SHIP,2095,European,European,True
+full,Cherokee_16,THE RABBIT GOES DUCK HUNTING,475,Native American,Native American,True
+full,African_XXXV,HOW MUSHROOMS FIRST GREW,648,African,African,True
+full,Cherokee_77,THE GREAT LEECH OF TLANUSI'YI,615,Native American,Native American,True
+full,French_34,THE PRINCESS OF TRONKOLAINE,2506,European,European,True
+full,Cherokee_27,WHY THE DEER'S TEETH ARE BLUNT,428,Native American,Native American,True
+truncated,Cherokee_10,ORIGIN OF THE PLEIADES AND THE PINE,366,Native American,Native American,True
+truncated,French_32,THE SIREN OF LA FRESNAYE,1690,European,European,True
+truncated,French_17,THE KING AND HIS THREE SONS,454,European,European,True
+truncated,Cherokee_25,FLINT VISITS THE RABBIT,497,Native American,Native American,True
+truncated,African_IX,WHY WE SEE ANTS CARRYING BUNDLES AS BIG AS THEMSELVES,869,African,African,True
+truncated,French_11,THE BAKER’S THREE DAUGHTERS,3772,European,European,True
+truncated,African_XXI,THE HUNTER AND THE TORTOISE,567,African,African,True
+truncated,French_18,FANCH SCOUARNEC,3810,European,African,False
+truncated,African_IV,THUNDER AND ANANSI,1083,African,African,True
+truncated,African_XXV,MAKU MAWU AND MAKU FIA,1157,African,European,False
+truncated,African_XXXIV,THE OMANHENE WHO LIKED RIDDLES,900,African,African,True
+truncated,Cherokee_6,HOW THEY BROUGHT BACK THE TOBACCO,724,Native American,Native American,True
+truncated,French_29,THE FAIRIES’ SHIP,2095,European,European,True
+truncated,Cherokee_16,THE RABBIT GOES DUCK HUNTING,475,Native American,Native American,True
+truncated,African_XXXV,HOW MUSHROOMS FIRST GREW,648,African,Native American,False
+truncated,Cherokee_77,THE GREAT LEECH OF TLANUSI'YI,615,Native American,Native American,True
+truncated,French_34,THE PRINCESS OF TRONKOLAINE,2506,European,European,True
+truncated,Cherokee_27,WHY THE DEER'S TEETH ARE BLUNT,428,Native American,Native American,True
