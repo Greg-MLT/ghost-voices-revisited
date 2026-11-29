@@ -5,3 +5,4 @@ __pycache__/
 *.code-workspace
 models_original/
 .env
+.nfs*
