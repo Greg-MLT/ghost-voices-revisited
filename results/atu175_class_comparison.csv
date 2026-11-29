@@ -1,0 +1,8 @@
+model,,BoW,BoW,CNN,CNN,BiLSTM (original),BiLSTM (original),BiLSTM (shortened),BiLSTM (shortened)
+condition,,full,truncated,full,truncated,full,truncated,full,truncated
+title,tradition,,,,,,,,
+Bouqui and Lapin: The Well,French Louisiana,Native American,Native American,European,Native American,Native American,European,European,Native American
+The Rabbit and the Frenchman,Biloxi,Native American,Native American,European,European,Native American,Native American,Native American,Native American
+The Rabbit and the Tar Wolf - Version 1,Cherokee,Native American,Native American,Native American,Native American,European,Native American,African,European
+The Rabbit and the Tar Wolf - Version 2,Cherokee,African,African,European,European,European,European,European,European
+Why Spiders Are Always Found in the Corners of Ceilings,West African,African,African,European,European,African,African,Native American,African
