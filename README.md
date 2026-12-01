@@ -35,7 +35,13 @@ The final comparative evaluation is presented in
 
 ## Data availability
 
-The prepared FULL and TRUN training datasets and the full
-validation dataset are included. Raw source texts and the
-separate ATU 175 test dataset are not currently included.
-These are required to reproduce the complete workflow.
+The repository includes the Project Gutenberg source corpora,
+extracted narratives, prepared training and validation datasets,
+and neural model configuration files.
+
+The complete ATU 175 test dataset is retained locally due to
+unverified redistribution rights for the French Louisiana
+variant. It may be made available upon request, subject to
+the applicable permissions.
+
+Saved evaluation outputs are included in the repository.
